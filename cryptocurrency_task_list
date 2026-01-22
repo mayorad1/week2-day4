@@ -1,0 +1,5 @@
+Associate each currency with its amount to obtain a hash such as: my_hash = {Bitcoin: 6558.07, Ethereum: 468.95, XRP: 0.487526, etc.}
+The cryptocurrency or currencies with the highest value.
+The cryptocurrency or currencies with the lowest value.
+The currencies with a price below 6000
+The most expensive currency among those with a price below 6000.

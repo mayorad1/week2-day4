@@ -1,0 +1,8 @@
+How many handles are there in this array?
+What is the shortest handle in this list?
+How many handles contain 5 characters (the @ does not count as a character)
+How many start with a capital letter (first letter after the @)?
+Sort the list of handles in alphabetical order.
+Sort the list of handles by handle size (smallest first, largest last).
+What is the position of the person in the array? @epenser ?
+Give me a breakdown of the handles by size (number of handles with 1 character, number of handles with 2 characters, number of handles with 3 characters, etc.)
